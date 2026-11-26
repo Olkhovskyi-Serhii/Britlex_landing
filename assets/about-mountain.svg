@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 460" fill="none">
+  <!-- Soft Clouds & Sun -->
+  <g stroke="#BDBDBD" stroke-width="2" stroke-linecap="round" fill="#F8F8F8">
+    <path d="M350 96h64c12 0 20-8 20-18s-8-18-18-18c-3-12-14-20-26-20-14 0-26 10-28 24-10 2-18 10-18 20 0 8 4 12 6 12Z"/>
+    <path d="M84 128h46c9 0 15-6 15-14s-6-14-14-14c-2-9-10-15-20-15-10 0-19 8-20 18-8 2-13 8-13 15 0 6 3 10 6 10Z"/>
+  </g>
+
+  <!-- Mountain Silhouettes -->
+  <path d="M40 416L172 192l68 94 74-156 146 286H40Z" fill="#F2F2F2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M128 416L252 146l130 270H128Z" fill="#FFFFFF" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Mountain Ridge Shading -->
+  <path d="M252 146l48 134-34-18-18 30-26-24-30 14 60-136Z" fill="#E6E6E6"/>
+  <path d="M252 146l130 270H264l24-96-36-174Z" fill="#D9D9D9" opacity="0.55"/>
+
+  <!-- Foliage Left & Right -->
+  <g stroke="#263238" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 416c-6-42 6-82 28-110-4 38 6 74 14 110H48Z" fill="#263238"/>
+    <path d="M74 416c10-32 28-56 48-70-12 24-18 48-20 70H74Z" fill="#E0E0E0"/>
+    <path d="M424 416c6-38-4-74-24-100 4 34-6 68-14 100h38Z" fill="#263238"/>
+    <path d="M396 416c-10-28-24-50-42-64 10 22 16 44 18 64h24Z" fill="#E0E0E0"/>
+  </g>
+
+  <!-- Summit Person with Flag -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Flagpole & Flag -->
+    <line x1="214" y1="62" x2="214" y2="148" stroke-width="2.6"/>
+    <path d="M214 64l40 14-40 16V64Z" fill="#263238"/>
+    <!-- Person -->
+    <circle cx="252" cy="74" r="13" fill="#FFFFFF"/>
+    <path d="M240 70c4-10 20-12 24 0" fill="#263238"/>
+    <path d="M240 94c4-6 20-6 24 0l4 24h-32l4-24Z" fill="#263238"/>
+    <path d="M240 96l-24-10" fill="none"/>
+    <path d="M264 96l16-14" fill="none"/>
+    <path d="M242 118l-8 28h10l8-20 8 20h10l-8-28Z" fill="#263238"/>
+  </g>
+
+  <!-- Climber Left (Ascending Rope) -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M214 148c-28 56-56 110-76 168" stroke-dasharray="4 4"/>
+    <circle cx="154" cy="284" r="12" fill="#FFFFFF"/>
+    <path d="M142 304c4-8 18-8 22 0l8 26h-28l-2-26Z" fill="#263238"/>
+    <path d="M148 330l-14 32h12l12-22 12 26h12l-10-36Z" fill="#263238"/>
+    <path d="M164 304l18-14" fill="none"/>
+  </g>
+
+  <!-- Climber Right (Climbing Ridge) -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="348" cy="276" r="12" fill="#FFFFFF"/>
+    <path d="M338 272c4-10 18-10 22 0" fill="#263238"/>
+    <path d="M334 294c4-8 20-8 24 0l6 28h-34l4-28Z" fill="#D9D9D9"/>
+    <path d="M338 322l-16 36h12l14-24 14 26h12l-12-38Z" fill="#263238"/>
+    <path d="M334 296l-22-14" fill="none"/>
+  </g>
+
+  <!-- Ground Baseline -->
+  <line x1="20" y1="416" x2="480" y2="416" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>

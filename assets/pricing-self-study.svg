@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" fill="none">
+  <!-- Background Screen: ONLINE TEST -->
+  <rect x="64" y="34" width="166" height="196" rx="8" fill="#FFFFFF" stroke="#263238" stroke-width="2"/>
+  <rect x="64" y="34" width="166" height="30" rx="8" fill="#263238"/>
+  <text x="147" y="54" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">ONLINE TEST</text>
+
+  <!-- Checklist Rows -->
+  <g stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="82" y="80" width="14" height="14" rx="2" fill="#FFFFFF"/>
+    <path d="M85 87l3 3 6-6"/>
+    <line x1="104" y1="84" x2="176" y2="84" stroke="#8F95A5" stroke-width="2"/>
+    <line x1="104" y1="92" x2="156" y2="92" stroke="#D9D9D9" stroke-width="2"/>
+
+    <rect x="82" y="108" width="14" height="14" rx="2" fill="#FFFFFF"/>
+    <path d="M85 115l3 3 6-6"/>
+    <line x1="104" y1="112" x2="184" y2="112" stroke="#8F95A5" stroke-width="2"/>
+    <line x1="104" y1="120" x2="162" y2="120" stroke="#D9D9D9" stroke-width="2"/>
+
+    <rect x="82" y="136" width="14" height="14" rx="2" fill="#FFFFFF"/>
+    <line x1="104" y1="140" x2="170" y2="140" stroke="#8F95A5" stroke-width="2"/>
+    <line x1="104" y1="148" x2="148" y2="148" stroke="#D9D9D9" stroke-width="2"/>
+  </g>
+
+  <!-- A / B / C Option Cards -->
+  <g stroke="#263238" stroke-width="1.6">
+    <rect x="82" y="168" width="38" height="44" rx="4" fill="#F5F5F5"/>
+    <text x="101" y="188" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#263238" stroke="none">A</text>
+    <rect x="94" y="196" width="14" height="10" rx="2" fill="#263238"/>
+
+    <rect x="128" y="168" width="38" height="44" rx="4" fill="#F5F5F5"/>
+    <text x="147" y="188" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#263238" stroke="none">B</text>
+    <rect x="140" y="196" width="14" height="10" rx="2" fill="#FFFFFF"/>
+
+    <rect x="174" y="168" width="38" height="44" rx="4" fill="#F5F5F5"/>
+    <text x="193" y="188" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#263238" stroke="none">C</text>
+    <rect x="186" y="196" width="14" height="10" rx="2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Student Woman Foreground Right -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Curly Hair -->
+    <circle cx="242" cy="118" r="26" fill="#263238"/>
+    <circle cx="222" cy="128" r="14" fill="#263238"/>
+    <circle cx="262" cy="128" r="14" fill="#263238"/>
+    <!-- Face -->
+    <circle cx="242" cy="126" r="16" fill="#FFFFFF"/>
+    <path d="M236 128c3 3 9 3 12 0" fill="none"/>
+    <!-- Sweater -->
+    <path d="M206 196c4-28 18-40 36-40s32 12 36 40l10 82H196l10-82Z" fill="#D9D9D9"/>
+    <!-- Laptop -->
+    <path d="M138 228h96l10 50h-96l-10-50Z" fill="#263238"/>
+    <line x1="126" y1="278" x2="262" y2="278" stroke-width="3"/>
+    <!-- Coffee Cup -->
+    <path d="M256 244h24l-4 34h-16l-4-34Z" fill="#FFFFFF"/>
+    <line x1="254" y1="244" x2="282" y2="244" stroke-width="2.6"/>
+  </g>
+
+  <!-- Desk Baseline -->
+  <line x1="26" y1="278" x2="314" y2="278" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>

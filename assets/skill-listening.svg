@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 255" fill="none">
+  <!-- Soundwaves & Background Lines -->
+  <g stroke="#BDBDBD" stroke-width="2" stroke-linecap="round">
+    <path d="M120 128c0-38 30-68 68-68s68 30 68 68"/>
+    <path d="M98 128c0-50 40-90 90-90s90 40 90 90"/>
+    <path d="M142 128c0-26 20-46 46-46s46 20 46 46"/>
+  </g>
+
+  <!-- Hanging Studio Lights / Badges -->
+  <rect x="302" y="42" width="60" height="40" rx="4" fill="#FFFFFF" stroke="#263238" stroke-width="1.8"/>
+  <line x1="318" y1="42" x2="318" y2="18" stroke="#263238" stroke-width="1.6"/>
+  <line x1="346" y1="42" x2="346" y2="18" stroke="#263238" stroke-width="1.6"/>
+  <path d="M314 62h36M314 70h24" stroke="#8F95A5" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Lightning Bolt Speech Badge -->
+  <g transform="translate(172 16)">
+    <path d="M0 10a10 10 0 0 1 10-10h24a10 10 0 0 1 10 10v18a10 10 0 0 1-10 10H22l-8 10v-10h-4A10 10 0 0 1 0 28V10Z" fill="#FFFFFF" stroke="#263238" stroke-width="1.8"/>
+    <path d="M24 8l-8 12h7l-3 11 9-13h-7l2-10Z" fill="#263238"/>
+  </g>
+
+  <!-- Center Large Microphone -->
+  <g stroke="#263238" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="174" y="102" width="28" height="58" rx="14" fill="#FFFFFF"/>
+    <line x1="178" y1="118" x2="198" y2="118"/>
+    <line x1="178" y1="128" x2="198" y2="128"/>
+    <line x1="178" y1="138" x2="198" y2="138"/>
+    <path d="M162 138c0 16 12 28 26 28s26-12 26-28" fill="none"/>
+    <line x1="188" y1="166" x2="188" y2="218"/>
+    <path d="M168 218h40" stroke-width="3"/>
+  </g>
+
+  <!-- Left Seated Listener with Headphones & Laptop -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Chair -->
+    <path d="M44 134h16v84H44" fill="none"/>
+    <line x1="40" y1="180" x2="88" y2="180"/>
+    <!-- Person -->
+    <circle cx="76" cy="112" r="14" fill="#FFFFFF"/>
+    <path d="M62 108c4-10 20-12 26 0" fill="#263238"/>
+    <path d="M60 112c0-10 8-18 16-18s16 8 16 18" fill="none" stroke-width="3"/>
+    <path d="M58 140c2-12 12-16 24-14l14 26-22 14-16-26Z" fill="#D9D9D9"/>
+    <path d="M74 166l32 6 12 46h-14l-10-32-24-4Z" fill="#263238"/>
+    <!-- Laptop -->
+    <path d="M104 146h28l-6 18h-28l6-18Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Right Standing Listener Taking Notes -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="294" cy="106" r="14" fill="#FFFFFF"/>
+    <path d="M280 102c4-12 22-14 28-2-6-2-18-2-28 2Z" fill="#263238"/>
+    <path d="M276 138c2-14 12-18 22-18s20 4 22 18l4 36h-52l4-36Z" fill="#FFFFFF"/>
+    <path d="M280 174l-6 44h14l8-28 8 28h14l-6-44Z" fill="#263238"/>
+    <!-- Clipboard -->
+    <rect x="256" y="138" width="22" height="28" rx="3" fill="#263238"/>
+    <line x1="262" y1="148" x2="272" y2="148" stroke="#FFFFFF" stroke-width="1.6"/>
+    <line x1="262" y1="154" x2="270" y2="154" stroke="#FFFFFF" stroke-width="1.6"/>
+  </g>
+
+  <!-- Floor -->
+  <line x1="24" y1="218" x2="360" y2="218" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>

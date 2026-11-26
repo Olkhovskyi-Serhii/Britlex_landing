@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" fill="none">
+  <!-- Wall Clock & Speech Bubble -->
+  <circle cx="96" cy="58" r="20" fill="#FFFFFF" stroke="#263238" stroke-width="2"/>
+  <path d="M96 46v12l8 6" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="148" y="42" width="54" height="32" rx="8" fill="#FFFFFF" stroke="#263238" stroke-width="1.8"/>
+  <circle cx="164" cy="58" r="2.5" fill="#263238"/>
+  <circle cx="175" cy="58" r="2.5" fill="#263238"/>
+  <circle cx="186" cy="58" r="2.5" fill="#263238"/>
+
+  <!-- Whiteboard: LESSON #1 -->
+  <rect x="218" y="44" width="128" height="96" rx="4" fill="#FFFFFF" stroke="#263238" stroke-width="2"/>
+  <text x="282" y="76" text-anchor="middle" font-family="Poppins, sans-serif" font-size="14" font-weight="600" fill="#263238">LESSON</text>
+  <text x="282" y="96" text-anchor="middle" font-family="Poppins, sans-serif" font-size="14" font-weight="600" fill="#263238">#1</text>
+  <line x1="238" y1="114" x2="326" y2="114" stroke="#D9D9D9" stroke-width="2"/>
+  <line x1="238" y1="124" x2="306" y2="124" stroke="#D9D9D9" stroke-width="2"/>
+
+  <!-- Teacher Standing -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="196" cy="96" r="14" fill="#FFFFFF"/>
+    <path d="M184 92c4-10 20-12 24 0" fill="#263238"/>
+    <path d="M178 134c2-14 10-20 18-20s16 6 18 20l4 46h-44l4-46Z" fill="#263238"/>
+    <path d="M214 132l28-24" fill="none"/>
+    <path d="M182 180l-6 84h14l8-58 8 58h14l-6-84Z" fill="#263238"/>
+  </g>
+
+  <!-- Student 1 at Desk (Left) -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="88" cy="144" r="13" fill="#FFFFFF"/>
+    <path d="M76 140c4-10 18-10 22 0" fill="#263238"/>
+    <path d="M72 174c2-10 10-14 18-14s16 4 18 14l4 24H68l4-24Z" fill="#D9D9D9"/>
+    <!-- Desk -->
+    <rect x="64" y="198" width="92" height="66" fill="#FFFFFF"/>
+    <rect x="64" y="198" width="92" height="10" fill="#263238"/>
+    <!-- Laptop -->
+    <path d="M104 176h30l-6 22h-30l6-22Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Student 2 at Desk (Right) -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="292" cy="148" r="13" fill="#FFFFFF"/>
+    <path d="M280 144c4-10 18-10 22 0" fill="#263238"/>
+    <path d="M274 178c2-10 10-14 18-14s16 4 18 14l4 20h-44l4-20Z" fill="#263238"/>
+    <!-- Desk -->
+    <rect x="242" y="198" width="92" height="66" fill="#FFFFFF"/>
+    <rect x="242" y="198" width="92" height="10" fill="#263238"/>
+    <path d="M258 176h30l6 22h-30l-6-22Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Floor -->
+  <line x1="28" y1="264" x2="352" y2="264" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>

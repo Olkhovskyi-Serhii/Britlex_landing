@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none">
+  <!-- Background Wall Shelf & Art -->
+  <g stroke="#263238" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="74" y1="74" x2="152" y2="74"/>
+    <rect x="82" y="50" width="8" height="24" fill="#263238"/>
+    <rect x="93" y="54" width="8" height="20" fill="#D9D9D9"/>
+    <rect x="104" y="48" width="9" height="26" fill="#FFFFFF"/>
+    <path d="M126 74h16l2-14h-20l2 14Z" fill="#263238"/>
+    <circle cx="134" cy="52" r="7" fill="#E6E6E6"/>
+
+    <!-- Wall Frame -->
+    <rect x="218" y="36" width="54" height="72" rx="2" fill="#FFFFFF"/>
+    <circle cx="245" cy="72" r="14" fill="#F0F0F0"/>
+    <path d="M234 94l11-14 11 14" fill="none"/>
+  </g>
+
+  <!-- Desk -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="138" y1="184" x2="296" y2="184" stroke-width="3"/>
+    <line x1="154" y1="184" x2="154" y2="268"/>
+    <line x1="278" y1="184" x2="278" y2="268"/>
+  </g>
+
+  <!-- Video Call Monitor / Laptop -->
+  <g stroke="#263238" stroke-width="2" stroke-linejoin="round">
+    <rect x="172" y="106" width="76" height="58" rx="4" fill="#FFFFFF"/>
+    <rect x="180" y="114" width="60" height="42" fill="#F5F5F5"/>
+    <!-- Tutor inside Video Call -->
+    <circle cx="210" cy="130" r="8" fill="#263238"/>
+    <path d="M196 156c2-10 8-14 14-14s12 4 14 14" fill="#263238"/>
+    <path d="M164 164h92l6 20h-104l6-20Z" fill="#263238"/>
+    <!-- Speech Bubble above Monitor -->
+    <rect x="160" y="64" width="44" height="26" rx="6" fill="#FFFFFF"/>
+    <circle cx="173" cy="77" r="2" fill="#263238"/>
+    <circle cx="182" cy="77" r="2" fill="#263238"/>
+    <circle cx="191" cy="77" r="2" fill="#263238"/>
+  </g>
+
+  <!-- Student Seated on Chair Left -->
+  <g stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Chair -->
+    <path d="M58 144v62h54" fill="none"/>
+    <line x1="78" y1="206" x2="72" y2="268"/>
+    <line x1="94" y1="206" x2="100" y2="268"/>
+    <!-- Person -->
+    <circle cx="96" cy="116" r="14" fill="#FFFFFF"/>
+    <path d="M82 114c2-14 22-18 28-4-6-2-18 0-28 4Z" fill="#263238"/>
+    <path d="M80 144c4-12 14-16 24-14l18 28-24 16-18-30Z" fill="#D9D9D9"/>
+    <path d="M98 172l36 4 14 78h-16l-10-54-36-4Z" fill="#263238"/>
+  </g>
+
+  <!-- Plant Right -->
+  <g stroke="#263238" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M294 268h28l4-36h-36l4 36Z" fill="#263238"/>
+    <path d="M308 232c-12-24-22-44-14-64 12 12 18 34 16 64Z" fill="#E6E6E6"/>
+    <path d="M310 232c8-26 22-46 34-54-4 22-14 40-28 54Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Floor -->
+  <line x1="30" y1="268" x2="334" y2="268" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>

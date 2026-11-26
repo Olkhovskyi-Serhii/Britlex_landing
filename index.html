@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Britlex — Learn Any Foreign Language</title>
+    <meta
+      name="description"
+      content="Landing page for Britlex language learning school featuring courses in Speaking, Writing, Reading, and Listening, pricing plans, and newsletter signup."
+    />
+    <meta property="og:title" content="Britlex — Learn Any Foreign Language" />
+    <meta
+      property="og:description"
+      content="Landing page for Britlex language learning school featuring courses in Speaking, Writing, Reading, and Listening, pricing plans, and newsletter signup."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#home" class="brand-logo" aria-label="Britlex home">
+          <span class="brand-logo__dark">Brit</span><span class="brand-logo__muted">lex</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#pricing" class="nav-link">Pricing</a></li>
+            <li><a href="#contacts" class="nav-link">Contacts</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn--outline header-cta" data-open-talk>
+            Let’s Talk
+          </button>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar menu-toggle__bar--short"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <div class="mobile-drawer__backdrop" data-close-drawer></div>
+        <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
+          <div class="mobile-drawer__head">
+            <a href="#home" class="brand-logo" data-close-drawer>
+              <span class="brand-logo__dark">Brit</span><span class="brand-logo__muted">lex</span>
+            </a>
+            <button type="button" class="drawer-close" aria-label="Close navigation menu" data-close-drawer>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+          <nav aria-label="Mobile navigation">
+            <ul class="mobile-nav-list">
+              <li><a href="#home" class="mobile-nav-link" data-close-drawer>Home</a></li>
+              <li><a href="#skills" class="mobile-nav-link" data-close-drawer>Skills</a></li>
+              <li><a href="#about" class="mobile-nav-link" data-close-drawer>About Us</a></li>
+              <li><a href="#pricing" class="mobile-nav-link" data-close-drawer>Pricing</a></li>
+              <li><a href="#contacts" class="mobile-nav-link" data-close-drawer>Contacts</a></li>
+            </ul>
+          </nav>
+          <button type="button" class="btn btn--outline mobile-drawer__cta" data-open-talk>
+            Let’s Talk
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero-section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1 class="hero-title" id="hero-title">
+              Learn<br />
+              Any Foreign<br />
+              Language
+            </h1>
+            <p class="hero-description">
+              With our teachers who write a program for each student, you will be able to make your
+              first sketch after the first lesson.
+            </p>
+            <a href="#pricing" class="btn btn--primary btn--hero">Get started</a>
+          </div>
+          <figure class="hero-media">
+            <img
+              src="assets/hero-learning.svg"
+              alt="Student wearing headphones surrounded by greeting speech bubbles in Spanish, Italian, Chinese, and English over a world map"
+              width="660"
+              height="560"
+              referrerpolicy="no-referrer"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <h2 class="section-title section-title--center" id="skills-title">Skills</h2>
+
+          <div class="skills-grid">
+            <article class="skill-card skill-card--speaking">
+              <figure class="skill-card__media skill-card__media--tall">
+                <img
+                  src="assets/skill-speaking.svg"
+                  alt="Two learners reviewing speaking completion milestones in front of a progress board"
+                  width="390"
+                  height="390"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <div class="skill-card__body">
+                <h3 class="skill-card__title">Speaking</h3>
+                <p class="skill-card__text">
+                  Improve your English skills and confidence. Live classes and interactive lessons
+                  online. 20% extra free for a limited time only
+                </p>
+                <p class="skill-card__text">
+                  Learn English online and improve your skills through our high-quality courses and
+                  resources – all designed for adult language learners.
+                </p>
+                <button type="button" class="btn btn--primary btn--card" data-skill="speaking">
+                  Learn more
+                </button>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--writing">
+              <figure class="skill-card__media">
+                <img
+                  src="assets/skill-writing.svg"
+                  alt="Hands typing an essay on a classic typewriter with speech bubbles"
+                  width="320"
+                  height="240"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <div class="skill-card__body">
+                <h3 class="skill-card__title">Writing</h3>
+                <p class="skill-card__text">
+                  One of the most important and extensive areas of natural science, the science that
+                  studies substances, also their composition
+                </p>
+                <button type="button" class="btn btn--primary btn--card" data-skill="writing">
+                  Learn more
+                </button>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--reading">
+              <figure class="skill-card__media">
+                <img
+                  src="assets/skill-reading.svg"
+                  alt="Learner reading a book comfortably in an armchair beside a tall bookshelf"
+                  width="370"
+                  height="245"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <div class="skill-card__body">
+                <h3 class="skill-card__title">Reading</h3>
+                <p class="skill-card__text">
+                  Perception and response actions of the user resulting from the use and/or upcoming
+                  use of the product, system or service
+                </p>
+                <button type="button" class="btn btn--primary btn--card" data-skill="reading">
+                  Learn more
+                </button>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--listening">
+              <div class="skill-card__body">
+                <h3 class="skill-card__title">Listening</h3>
+                <p class="skill-card__text">
+                  Here you can find activities to practise your listening skills. Listening will
+                  help you to improve your understanding
+                </p>
+                <button type="button" class="btn btn--primary btn--card" data-skill="listening">
+                  Learn more
+                </button>
+              </div>
+              <figure class="skill-card__media skill-card__media--wide">
+                <img
+                  src="assets/skill-listening.svg"
+                  alt="Studio microphone with radio waves flanked by learners practicing listening"
+                  width="385"
+                  height="255"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-content">
+            <h2 class="section-title" id="about-title">About Us</h2>
+            <p class="about-description">
+              The model offers a framework for discussing problems related to the user's experience,
+              as well as possible ways and means of solving them. Application development begins at
+              the top level (strategy), where the future software product is described quite
+              abstractly from the point of view of the expectations of both users and the customer.
+            </p>
+            <dl class="about-stats">
+              <div class="stat-item">
+                <dt class="stat-item__label">Pupils</dt>
+                <dd class="stat-item__value">800</dd>
+              </div>
+              <div class="stat-item">
+                <dt class="stat-item__label">Teachers</dt>
+                <dd class="stat-item__value">18</dd>
+              </div>
+              <div class="stat-item">
+                <dt class="stat-item__label">Foreign languages</dt>
+                <dd class="stat-item__value">6</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="about-media">
+            <img
+              src="assets/about-mountain.svg"
+              alt="Three climbers reaching the summit of a mountain peak with a flag"
+              width="500"
+              height="460"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+          <h2 class="section-title section-title--center" id="pricing-title">Pricing</h2>
+
+          <div class="pricing-grid">
+            <article class="pricing-card">
+              <figure class="pricing-card__media">
+                <img
+                  src="assets/pricing-self-study.svg"
+                  alt="Student completing an online language test on a laptop"
+                  width="340"
+                  height="310"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <h3 class="pricing-card__title">Self-Study Online Course</h3>
+              <p class="pricing-card__text">
+                Start learning English online in live classes with qualified EC teachers and
+                students from all over the world.
+              </p>
+              <div class="pricing-tag">
+                <span class="pricing-tag__amount">£5.99</span>
+                <span class="pricing-tag__period">per month</span>
+              </div>
+            </article>
+
+            <article class="pricing-card">
+              <figure class="pricing-card__media">
+                <img
+                  src="assets/pricing-live-classes.svg"
+                  alt="Teacher presenting Lesson #1 on a whiteboard to online students"
+                  width="380"
+                  height="300"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <h3 class="pricing-card__title">Live Online Classes</h3>
+              <p class="pricing-card__text">
+                Interactive group classes with expert teachers. Free 7-day trial
+              </p>
+              <div class="pricing-tag">
+                <span class="pricing-tag__amount">£12.99</span>
+                <span class="pricing-tag__period">per month</span>
+              </div>
+            </article>
+
+            <article class="pricing-card">
+              <figure class="pricing-card__media">
+                <img
+                  src="assets/pricing-personal.svg"
+                  alt="Student having a one-to-one video tutoring session on a laptop"
+                  width="360"
+                  height="300"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <h3 class="pricing-card__title">Personal Tuition</h3>
+              <p class="pricing-card__text">
+                Online one-to-one English tutoring – enjoy our first session for only $1
+              </p>
+              <div class="pricing-tag">
+                <span class="pricing-tag__amount">£12.99</span>
+                <span class="pricing-tag__period">per month</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Us Section -->
+      <section class="contact-section" id="contacts" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <figure class="contact-media">
+            <img
+              src="assets/contact-airplane.svg"
+              alt="Student running forward while launching a paper airplane"
+              width="470"
+              height="420"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </figure>
+          <div class="contact-content">
+            <h2 class="section-title" id="contact-title">Contact Us</h2>
+            <p class="contact-description">
+              Discover your current English level by taking our free online English test. Sign up to
+              our newsletter for learning tips and free resources
+            </p>
+            <form class="contact-form" id="newsletter-form" novalidate>
+              <div class="contact-form__row">
+                <label for="newsletter-email" class="visually-hidden">E-mail address</label>
+                <input
+                  id="newsletter-email"
+                  class="contact-input"
+                  type="email"
+                  name="email"
+                  placeholder="Enter Your E-mail"
+                  autocomplete="email"
+                  required
+                />
+                <button type="submit" class="btn btn--primary btn--subscribe">Subscribe</button>
+              </div>
+              <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#home" class="brand-logo" aria-label="Britlex home">
+          <span class="brand-logo__dark">Brit</span><span class="brand-logo__muted">lex</span>
+        </a>
+
+        <nav aria-label="Legal navigation">
+          <ul class="footer-links">
+            <li>
+              <button type="button" class="footer-link-btn" data-legal="terms">
+                Terms and Conditions
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer-link-btn" data-legal="privacy">
+                Privacy Policy
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer-link-btn" data-legal="cookies">
+                Cookie Policy
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Shared Accessible Modal Dialog -->
+    <div class="modal" id="info-modal" hidden>
+      <div class="modal__backdrop" data-close-modal></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        aria-describedby="modal-body"
+      >
+        <div class="modal__header">
+          <h3 class="modal__title" id="modal-title"></h3>
+          <button type="button" class="modal__close" aria-label="Close dialog" data-close-modal>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+        <div class="modal__body" id="modal-body"></div>
+      </div>
+    </div>
+  </body>
+</html>
